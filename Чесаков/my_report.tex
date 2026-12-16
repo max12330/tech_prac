@@ -41,6 +41,25 @@
 \renewcommand{\rmdefault}{cmr} % курсив и полужирный включаются здесь.
 \newcommand{\eqdef}{\stackrel {\rm def}{=}}
 
+
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\norm}[1]{\left\| #1 \right\|}
+\newcommand{\abs}[1]{\left\lvert #1 \right\rvert}
+
+\renewcommand{\leq}{\leqslant}
+\renewcommand{\le}{\leqslant}
+\renewcommand{\geq}{\geqslant}
+\renewcommand{\ge}{\geqslant}
+
+\newcommand{\el}{\mathscr{L}}
+\newcommand{\eps}{\varepsilon}
+
+\let\phi\varphi
+\let\epsilon\varepsilon
+\let\eps\varepsilon
+
+
 \newtheorem{lem}{Лемма}
 
 \begin{document}
@@ -196,8 +215,8 @@ $P_k$ & 0.377964 & 0.156558 & 0.120131 & 0.101275 & 0.089225 & 0.080666 & 0.0741
 
 Математическое ожидание и дисперсия вычисляются по формулам:
 \[
-\mathbb E\xi = \sum_{k=0}^{m-1} k P_k, \qquad
-\mathbb D\xi = \sum_{k=0}^{m-1} k^2 P_k - (\mathbb E\xi)^2.
+\mathbb E\xi = \sum\limits_{k=0}^{m-1} k P_k, \qquad
+\mathbb D\xi = \sum\limits_{k=0}^{m-1} k^2 P_k - (\mathbb E\xi)^2.
 \]
 Для $m=7$ после подстановки получаем:
 \[
@@ -206,7 +225,7 @@ $P_k$ & 0.377964 & 0.156558 & 0.120131 & 0.101275 & 0.089225 & 0.080666 & 0.0741
 
 \subsection{Метод моделирования}
 
-Для моделирования дискретной случайной величины с заданным распределением используется стандартный метод, основанный на обращении \\ функции распределения. Пусть $F(k) = \sum_{i=0}^{k} P_i$ — кумулятивная функция. Алгоритм:
+Для моделирования дискретной случайной величины с заданным распределением используется стандартный метод, основанный на обращении \\ функции распределения. Пусть $F(k) = \sum\limits_{i=0}^{k} P_i$ — кумулятивная функция. Алгоритм:
 \begin{enumerate}
     \item генерируем случайное число, распределенное равномерно на отрезке $(0,1)$: $u \sim U(0,1)$;
     \item находим наименьшее $k$ такое, что $u \le F(k)$;
@@ -217,7 +236,7 @@ $P_k$ & 0.377964 & 0.156558 & 0.120131 & 0.101275 & 0.089225 & 0.080666 & 0.0741
 
 Для проверки гипотезы о том, что выборка имеет данное распределение, используется статистика Пирсона:
 \[
-\chi^2 = \sum_{k=0}^{m-1} \frac{(n_k - N P_k)^2}{N P_k},
+\chi^2 = \sum\limits_{k=0}^{m-1} \frac{(n_k - N P_k)^2}{N P_k},
 \]
 где $n_k$ — наблюдаемая частота значения $k$, $N$ — объём выборки. При справедливости гипотезы статистика асимптотически распределена как $\chi^2$ с $df = m-1$ степенями свободы (параметры распределения известны). Гипотеза отвергается, если $\chi^2 > \chi^2_{\alpha, df}$ для выбранного уровня значимости $\alpha$.
 
@@ -246,7 +265,7 @@ F_\xi(x) = C(1-\cos x), \quad x \in [0, \pi/4],
 
 Максимум функции распределения достигается при $x = \pi/4$:
 \[
-C\left(1-\cos\frac{\pi}{4}\right)=1 \Rightarrow C = \frac{1}{1-\sqrt{2}/2} = 2+\sqrt{2}.
+C\left(1-\cos\frac{\pi}{4}\right)=1 \implies C = \frac{1}{1 - \sqrt{2}/2} = 2 + \sqrt{2}.
 \]
 Плотность распределения:
 \[
@@ -257,7 +276,7 @@ f_\xi(x) = F'_\xi(x) = (2+\sqrt{2})\sin x, \quad x\in[0,\pi/4].
 
 Для непрерывной случайной величины с функцией распределения $F(x)$ можно получить выборку, генерируя $u\sim U(0,1)$ и решая уравнение $F(x)=u$ относительно $x$. Если $F$ строго монотонна, то $x = F^{-1}(u)$. В нашем случае:
 \[
-(2+\sqrt{2})(1-\cos x) = u \Rightarrow \cos x = 1 - \frac{u}{2+\sqrt{2}},
+(2+\sqrt{2})(1-\cos x) = u \implies \cos x = 1 - \frac{u}{2+\sqrt{2}},
 \]
 откуда
 \[
@@ -268,16 +287,16 @@ F^{-1}(u) = \arccos\left(1 - \frac{u}{2+\sqrt{2}}\right), \quad u\in[0,1].
 \subsection{Теоретические моменты}
 Математическое ожидание:
 \[
-\mathbb E\xi=\int_0^{\pi/4} x\, f_\xi(x)\,dx
-= C\int_0^{\pi/4} x\sin x\,dx.
+\mathbb E\xi=\int\limits_0^{\pi/4} x\, f_\xi(x)\dd x
+= C\int\limits_0^{\pi/4} x\sin x\dd x.
 \]
 Интегрование по частям:
 \[
-\int x\sin x\,dx = -x\cos x+\sin x.
+\int x\sin x\dd x = -x\cos x+\sin x.
 \]
 Тогда
 \[
-\int_0^{\pi/4} x\sin x\,dx
+\int\limits_0^{\pi/4} x\sin x\dd x
 = \left[-x\cos x+\sin x\right]_0^{\pi/4}
 = -\frac{\pi}{4}\cdot\frac{\sqrt2}{2}+\frac{\sqrt2}{2}
 = \frac{\sqrt2}{2}\left(1-\frac{\pi}{4}\right).
@@ -302,15 +321,15 @@ F^{-1}(u) = \arccos\left(1 - \frac{u}{2+\sqrt{2}}\right), \quad u\in[0,1].
 \]
 Теперь необходимо вычислить \(\mathbb E\xi^2\):
 \[
-\mathbb E\xi^2=C\int_0^{\pi/4} x^2\sin x\,dx.
+\mathbb E\xi^2=C\int\limits_0^{\pi/4} x^2\sin x\dd x.
 \]
 Можно применить интегрирование по частям дважды (или использовать известную первообразную):
 \[
-\int x^2\sin x\,dx = -x^2\cos x+2x\sin x+2\cos x.
+\int x^2\sin x\dd x = -x^2\cos x+2x\sin x+2\cos x.
 \]
 После подстановки пределов:
 \[
-\int_0^{\pi/4} x^2\sin x\,dx
+\int\limits_0^{\pi/4} x^2\sin x\dd x
 = \left[-x^2\cos x+2x\sin x+2\cos x\right]_0^{\pi/4}.
 \]
 \[
@@ -350,7 +369,7 @@ F^{-1}(u) = \arccos\left(1 - \frac{u}{2+\sqrt{2}}\right), \quad u\in[0,1].
 
 Для проверки гипотезы о непрерывном распределении выборку группируют в $k$ интервалов, обычно равновероятных. Количество интервалов выбирают по формуле Стёрджеса: $k = \lfloor 1 + 3.322\log_{10} N \rfloor$. Границы интервалов находят как квантили теоретического распределения: $x_i = F^{-1}(i/k)$, $i=0,\dots,k$. Тогда ожидаемая частота в каждом интервале равна $N/k$. Статистика:
 \[
-\chi^2 = \sum_{i=1}^{k} \frac{(n_i - N/k)^2}{N/k},
+\chi^2 = \sum\limits_{i=1}^{k} \frac{(n_i - N/k)^2}{N/k},
 \]
 где $n_i$ — наблюдаемая частота. Степени свободы $df = k-1$ (параметры распределения известны). Гипотеза принимается, если $\chi^2 < \chi^2_{\alpha, df}$.
 
@@ -382,19 +401,19 @@ f_{\xi,\eta}(x,y) =
 
 Интеграл от плотности по области должен равняться 1:
 \[
-\int_1^2\int_1^2 \frac{C}{x+y}\,dy\,dx = 1.
+\int\limits_1^2\int\limits_1^2 \frac{C}{x+y}\dd y\dd x = 1.
 \]
 Вычислим внутренний интеграл:
 \[
-\int_1^2 \frac{dy}{x+y} = \ln\frac{x+2}{x+1}.
+\int\limits_1^2 \frac{1}{x+y}\dd y = \ln\frac{x+2}{x+1}.
 \]
 Тогда
 \[
-C \int_1^2 \ln\frac{x+2}{x+1}\,dx = 1.
+C \int\limits_1^2 \ln\frac{x+2}{x+1}\dd x = 1.
 \]
 Вычислим внешний интеграл:
 \[
-\int_1^2 \ln\frac{x+2}{x+1}\,dx = \left[(x+2)\ln(x+2) - (x+1)\ln(x+1)\right]_1^2
+\int\limits_1^2 \ln\frac{x+2}{x+1}\dd x = \left[(x+2)\ln(x+2) - (x+1)\ln(x+1)\right]_1^2
 = \ln\frac{1024}{729}.
 \]
 Следовательно,
@@ -407,7 +426,7 @@ C = \frac{1}{\ln(1024/729)} \approx 2.940.
 %
 %Для использования метода условных распределений (хотя мы применяем метод исключения) полезно знать маргинальные плотности:
 %\[
-%f_\xi(x) = \int_1^2 \frac{C}{x+y}\,dy = C\ln\frac{x+2}{x+1}, \quad x\in[1,2],
+%f_\xi(x) = \int\limits_1^2 \frac{C}{x+y}\dd y = C\ln\frac{x+2}{x+1}, \quad x\in[1,2],
 %\]
 %\[
 %f_\eta(y) = C\ln\frac{y+2}{y+1}, \quad y\in[1,2].
@@ -439,11 +458,11 @@ P_{\text{принятия}} = \frac{1}{M} = \frac{2}{C} \approx 0.6802.
 В силу симметрии $\mathbb E\xi = \mathbb E\eta$, $\mathbb D\xi = \mathbb D\eta$. Выведем их.
 
 \[
-\mathbb E\xi = \int_1^2 x f_\xi(x)\,dx = C\int_1^2 x\ln\frac{x+2}{x+1}\,dx.
+\mathbb E\xi = \int\limits_1^2 x f_\xi(x)\dd x = C\int\limits_1^2 x\ln\frac{x+2}{x+1}\dd x.
 \]
 После интегрирования по частям получаем:
 \[
-\int_1^2 x\ln\frac{x+2}{x+1}\,dx = \frac12,
+\int\limits_1^2 x\ln\frac{x+2}{x+1}\dd x = \frac12,
 \]
 следовательно,
 \[
@@ -452,7 +471,7 @@ P_{\text{принятия}} = \frac{1}{M} = \frac{2}{C} \approx 0.6802.
 
 Для второго момента:
 \[
-\mathbb E\xi^2 = C\int_1^2 x^2\ln\frac{x+2}{x+1}\,dx.
+\mathbb E\xi^2 = C\int\limits_1^2 x^2\ln\frac{x+2}{x+1}\dd x.
 \]
 Вычисление даёт:
 \[
@@ -481,20 +500,20 @@ P_{\text{принятия}} = \frac{1}{M} = \frac{2}{C} \approx 0.6802.
 
 Найдём \(\mathbb E[\xi\eta]\):
 \[
-\mathbb E[\xi\eta] = C\int_1^2\int_1^2 \frac{xy}{x+y}\,dy\,dx.
+\mathbb E[\xi\eta] = C\int\limits_1^2\int\limits_1^2 \frac{xy}{x+y}\dd y\dd x.
 \]
 Внутренний интеграл:
 \[
-\int_1^2 \frac{xy}{x+y}\,dy
-= \int_1^2 \left(x - \frac{x^2}{x+y}\right)dy
+\int\limits_1^2 \frac{xy}{x+y}\dd y
+= \int\limits_1^2 \left(x - \frac{x^2}{x+y}\right)\dd y
 = x - x^2\ln\frac{x+2}{x+1}.
 \]
 Тогда
 \[
-\mathbb E[\xi\eta] = C\int_1^2 \left(x - x^2\ln\frac{x+2}{x+1}\right)dx
+\mathbb E[\xi\eta] = C\int\limits_1^2 \left(x - x^2\ln\frac{x+2}{x+1}\right)\dd x
 = C\left(\frac{3}{2} - I_2\right),
 \]
-где \(I_2 = \int_1^2 x^2\ln\frac{x+2}{x+1}\,dx = \frac{34}{3}\ln2 - 6\ln3 - \frac12\).
+где \(I_2 = \int\limits_1^2 x^2\ln\displaystyle\frac{x+2}{x+1}\dd x = \frac{34}{3}\ln2 - 6\ln3 - \frac12\).
 
 Таким образом,
 \[

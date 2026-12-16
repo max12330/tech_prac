@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1797441704.89334 "d:/Максим/Обучение/СГУ/Практики+курсовая/Мех-мат/практика после 2 курса/Чесаков/my_report.tex" "my_report.pdf" "my_report" 1797441707.02613 0
+["pdflatex"] 1797447497.9585 "d:/Максим/Обучение/СГУ/Практики+курсовая/Мех-мат/практика после 2 курса/Чесаков/my_report.tex" "my_report.pdf" "my_report" 1797447500.01517 0
   "C:/Program Files/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1233951848 1004 54797486969f23fa377b128694d548df ""
   "C:/Program Files/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex8.tfm" 1233951848 988 bdf658c3bfc2d96d3c8b02cfc1c94c20 ""
   "C:/Program Files/MiKTeX/fonts/tfm/public/amsfonts/symbols/msam10.tfm" 1233951854 916 f87d7c45f9c908e672703b83b72241a3 ""
@@ -22,6 +22,7 @@
   "C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb" 1247596667 35752 024fb6c41858982481f6968b5fc26508 ""
   "C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb" 1247596667 32722 d7379af29a190c3f453aba36302ff5a9 ""
   "C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb" 1247596667 32569 5e5ddc8df908dea60932f3c484a54c0d ""
+  "C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/symbols/msam10.pfb" 1247596673 31764 459c573c03a4949a528c2cc7f557e217 ""
   "C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb" 1247596673 34694 870c211f62cb72718a00e353f14f254d ""
   "C:/Program Files/MiKTeX/tex/context/base/mkii/supp-pdf.mkii" 1580390158 71627 94eb9990bed73c364d7f53f960cc8c5b ""
   "C:/Program Files/MiKTeX/tex/generic/atbegshi/atbegshi.sty" 1575571100 24708 5584a51a7101caf7e6bbf1fc27d8f7b1 ""
@@ -130,11 +131,11 @@
   "C:/Users/chesm/AppData/Local/MiKTeX/fonts/tfm/lh/lh-t2a/latt1200.tfm" 1747481379 1272 bf3bb5cc29880b269c8bcb412a1ac6e2 ""
   "C:/Users/chesm/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1747480801 24215231 338f1eb12dcd1bbf9c53ff7a26820d96 ""
   "SCWorks.cls" 1797441586 34567 749cb579becc4dcb08ed77e7262fc75d ""
-  "d:/Максим/Обучение/СГУ/Практики+курсовая/Мех-мат/практика после 2 курса/Чесаков/my_report.tex" 1797441704 51157 7f64b0685feda920a097cd17509c964c ""
-  "my_report.aux" 1797441706 6042 6b2b35ca34d182d7704bc4bba1603ebc "pdflatex"
-  "my_report.out" 1797441706 8714 2d6384014403dc280acdbd99670871e3 "pdflatex"
-  "my_report.tex" 1797441704 51157 7f64b0685feda920a097cd17509c964c ""
-  "my_report.toc" 1797441706 3981 7f4991b79cc435cbd09847fe54d8706d "pdflatex"
+  "d:/Максим/Обучение/СГУ/Практики+курсовая/Мех-мат/практика после 2 курса/Чесаков/my_report.tex" 1797447496 51800 c17c9e004976c3807c122589e2c4ce8c ""
+  "my_report.aux" 1797447499 6042 2c7206c7c70d5d5be3814f33363a2ef8 "pdflatex"
+  "my_report.out" 1797447499 8714 2d6384014403dc280acdbd99670871e3 "pdflatex"
+  "my_report.tex" 1797447496 51800 c17c9e004976c3807c122589e2c4ce8c ""
+  "my_report.toc" 1797447499 3981 a26c386b3ab0d50d3ebbc48d2c9249ec "pdflatex"
   (generated)
   "my_report.aux"
   "my_report.log"
