@@ -1,0 +1,18 @@
+\frametitle{If}
+\frametitle{\normalsize Пример вставки кода \slnumber}
+    \small
+
+\begin{verbatim}
+par(mfrow=c(2,2))
+z=runif(1000, min = 0, max = 3)
+plot(z)
+h<-hist(z, breaks = 12, col= "grey", xlab="Равномерное распред",
+        main = "Гистограмма равн распр")
+xfit <- seq(min(z), max(z), length(50))
+yfit <- dunif(xfit, min = 0, max =3)
+yfit <- yfit*length(z)*diff(h$mids[1:2])
+lines(xfit, yfit, col ="blue", lwd=2)
+box()
+
+\end{verbatim}
+
