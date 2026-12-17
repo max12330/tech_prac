@@ -7,10 +7,9 @@
 \contentsline {subsection}{\numberline {1.4}Критерий согласия хи-квадрат}{6}{subsection.1.4}%
 \contentsline {section}{\numberline {2}Моделирование непрерывной случайной величины. Метод обратных функций}{7}{section.2}%
 \contentsline {subsection}{\numberline {2.1}Постановка задачи}{7}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Нахождение константы и плотности}{7}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Метод обратных функций}{7}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}Теоретические моменты}{8}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}Критерий хи-квадрат для непрерывной случайной величины}{9}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.2}Метод обратных функций}{7}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Теоретические моменты}{8}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Критерий хи-квадрат для непрерывной случайной величины}{9}{subsection.2.4}%
 \contentsline {section}{\numberline {3}Моделирование случайных векторов}{11}{section.3}%
 \contentsline {subsection}{\numberline {3.1}Постановка задачи}{11}{subsection.3.1}%
 \contentsline {subsection}{\numberline {3.2}Нахождение константы $C$}{11}{subsection.3.2}%
